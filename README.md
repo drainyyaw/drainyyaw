@@ -2,7 +2,7 @@
   <img src="./moon-garden.png" width="100%" alt="Moon Garden — a crescent moon and a caged star above blue clouds">
 </p>
 <p align="center">
-  <img src="./terminal.svg" width="100%" alt="drainyyaw — Developer · Designer · Marketer | Stack: C++ · Rust · Git">
+  <img src="./terminal.svg" width="100%" alt="drainyyaw — Developer · Designer · Debil | Stack: C++ · Rust · Git">
 </p>
 
 **Projects & contact**

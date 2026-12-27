@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-labelledby="t">
-  <title id="t">drainyyaw · Developer · Designer · Marketer — C++ · Rust · Git</title>
+  <title id="t">drainyyaw · Developer · Designer · Debil — C++ · Rust · Git</title>
   <rect x="1" y="1" width="898" height="184" rx="12" fill="#090d13" stroke="#303842" stroke-width="2"/>
   <g fill="#aecfff"><circle cx="27" cy="25" r="5.5"/><circle cx="46" cy="25" r="5.5" fill="#f7c6df"/><circle cx="65" cy="25" r="5.5" fill="#ffe29e"/></g>
   <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#f0f4fa">
     <text x="96" y="31" font-size="16" fill="#a1acbf">~/profile</text>
     <text x="25" y="77" font-size="24"><tspan fill="#aecfff" font-weight="bold">drainyyaw@moon</tspan>:~$ whoami</text>
-    <text x="25" y="118" font-size="25" fill="#f7c6df">Developer · Designer · Marketer</text>
+    <text x="25" y="118" font-size="25" fill="#f7c6df">Developer · Designer · Debil</text>
     <text x="25" y="159" font-size="23"><tspan fill="#ffe29e" font-weight="bold">Stack</tspan>  C++ · Rust · Git</text>
     <rect x="349" y="139" width="11" height="23" fill="#aecfff"/>
   </g>
