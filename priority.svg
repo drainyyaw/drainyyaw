@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 94" width="294" height="94" role="img" aria-label="Priority — priority-solution.ru">
+  <rect width="294" height="94" rx="12" fill="#f7c6df"/>
+  <g fill="#121828" font-family="Arial,'Liberation Sans',sans-serif">
+    <text x="87" y="46" font-size="29" font-weight="bold">Priority</text><text x="88" y="72" font-size="17">priority-solution.ru</text>
+  </g>
+  <g stroke="#121828" fill="none">
+    <path transform="translate(45 47)" d="M0-25V25 M-25 0H25 M-21.65-12.5L21.65 12.5 M-21.65 12.5L21.65-12.5 M-12.5-21.65L12.5 21.65 M-12.5 21.65L12.5-21.65" stroke-width="6.5"/>
+    <path d="M257 36l15-15m-14 0h14v14" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 94" width="294" height="94" role="img" aria-label="Sealify — Music player">
+  <rect width="294" height="94" rx="12" fill="#aecfff"/>
+  <g fill="#121828" font-family="Arial,'Liberation Sans',sans-serif">
+    <circle cx="45" cy="47" r="25"/><circle cx="45" cy="47" r="10" fill="#aecfff"/><circle cx="45" cy="47" r="3"/>
+    <text x="87" y="46" font-size="29" font-weight="bold">Sealify</text><text x="88" y="72" font-size="17">Music player</text>
+  </g>
+  <path d="M26 44a20 20 0 0 1 16-16M48 66a20 20 0 0 0 16-16" fill="none" stroke="#aecfff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M257 36l15-15m-14 0h14v14" stroke="#121828" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

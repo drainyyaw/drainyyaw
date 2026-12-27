@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 94" width="294" height="94" role="img" aria-label="Contact — Telegram @sealvocaloid">
+  <rect width="294" height="94" rx="12" fill="#ffe29e"/>
+  <g fill="#121828" font-family="Arial,'Liberation Sans',sans-serif">
+    <path d="M17 43L68 22Q72 21 71 26L63 69Q62 73 58 70L41 58L33 65L34 54L60 32L29 50L17 46Q14 45 17 43Z"/>
+    <text x="87" y="46" font-size="29" font-weight="bold">Contact</text><text x="88" y="72" font-size="17">@sealvocaloid</text>
+  </g>
+  <path d="M257 36l15-15m-14 0h14v14" stroke="#121828" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
